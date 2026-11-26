@@ -1,0 +1,17 @@
+# Bytecode y cachés de Python
+__pycache__/
+*.py[cod]
+*$py.class
+tests/__pycache__/
+
+# Entornos virtuales y pruebas
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Editores y sistema operativo
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

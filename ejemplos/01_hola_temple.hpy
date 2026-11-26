@@ -1,0 +1,16 @@
+# Primer programa en HolyPy: sin main(), directo al grano
+var nombre = "Viajero"
+var nivel = 7
+var iluminado = true
+
+print("Bienvenido a HolyPy,", nombre)
+
+if iluminado and nivel >= 5:
+    print("Tu codigo camina en la luz.")
+elif nivel > 0:
+    print("Sigue practicando, vas por buen camino.")
+else:
+    print("Todo empieza con una primera linea.")
+
+nivel = nivel + 1
+print("Nuevo nivel:", nivel)

@@ -1,0 +1,28 @@
+# Buscador de numeros primos hasta un limite dado
+
+func es_primo(numero):
+    if numero < 2:
+        return false
+    var divisor = 2
+    while divisor * divisor <= numero:
+        if numero % divisor == 0:
+            return false
+        divisor = divisor + 1
+    return true
+
+func primos_hasta(limite):
+    var resultado = []
+    var n = 2
+    while n <= limite:
+        if es_primo(n):
+            append(resultado, n)
+        n = n + 1
+    return resultado
+
+var primos = primos_hasta(30)
+print("Primos encontrados:", len(primos))
+print("Lista:", primos)
+
+# Reemplazamos el primero solo para probar asignacion por indice
+primos[0] = 999
+print("Primer elemento modificado:", primos[0])
